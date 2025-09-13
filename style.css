@@ -1,0 +1,43 @@
+body {
+    background: linear-gradient(-45deg, #cfd8dc, #6f818a, #50646e, #707172, #d4dfe6);
+    background-size: 400% 400%;
+    animation: gradientMove 15s ease infinite;
+  }
+  
+  @keyframes gradientMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+  }  
+
+.firsth{margin: 8% auto;
+width: 25rem; height: 25rem;
+border: 1px solid rgb(3, 21, 225);
+border-radius: 15px;
+background-color: rgb(71, 71, 71);
+box-shadow: 0 0 35px rgb(218, 211, 211);}
+
+.picture{width: 18rem; height: 16rem;}
+
+img{width: 17rem; height: 17rem;
+border-radius: 50%;
+margin-left: 4rem;
+margin-top: 1rem;}
+
+h2{text-align: center; color: beige;
+     margin: 9% 0 0;}
+
+p{text-align: center;color: beige;
+margin-top:3px; padding-top: 0;
+margin-bottom: 8.5px;}
+
+i{display: inline; margin-left: 18%;
+    margin-top: 0;
+text-align:center;
+font-size: 2.5rem;
+text-shadow: 0 0 7px rgb(224, 215, 215);}
+
+@media screen and (max-width:420px){.firsth{margin: 8% 1%;
+  width: 23rem;}
+.picture{justify-items: center;}
+img{justify-content: center;margin-left: 3rem;}}
